@@ -1,0 +1,64 @@
+.otp-container {
+  width: 350px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.otp-container h2 {
+  margin-bottom: 10px;
+}
+
+.otp-full-input {
+  width: 80%;
+  height: 50px;
+  margin-top: 15px;
+  font-size: 20px;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.otp-full-input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.verify-btn {
+  width: 85%;
+  height: 45px;
+  margin-top: 20px;
+  background: #4a90e2;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.verify-btn:hover {
+  background: #3578c8;
+}
+
+.resend-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.resend-link {
+  color: #4a90e2;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.resend-link:hover {
+  text-decoration: underline;
+}
